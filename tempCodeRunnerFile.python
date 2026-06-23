@@ -1,0 +1,8 @@
+input1=list(input("enter list"))
+arr1=[int(a) for a in input1]
+var1=set(arr1)
+if len(var1)==len(arr1):
+    print("False")
+else:
+    print("True")
+    
